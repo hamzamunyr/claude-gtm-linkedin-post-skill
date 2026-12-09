@@ -1,6 +1,8 @@
-# Claude LinkedIn Post Skill
+# Claude GTM LinkedIn Post Skill
 
-A Claude skill that writes, scores and improves LinkedIn posts using patterns from **881 top-performing posts** by 30 creators in B2B sales, GTM engineering, outbound and AI.
+A Claude skill that writes, scores and improves LinkedIn posts using patterns from **881 top-performing posts** by 30 creators in GTM engineering, B2B sales, outbound and AI.
+
+Built for GTM engineers, outbound agencies, founders and B2B marketers who want LinkedIn posts that bring inbound leads.
 
 It doesn't guess what works. Every rule comes from measuring each post against its own creator's median post, so a big account and a small account are judged the same way.
 
@@ -28,30 +30,53 @@ It doesn't guess what works. Every rule comes from measuring each post against i
 | Weakest image style | Chart (1.3x) |
 | Hashtags in top posts | median **0** |
 
-Full breakdown: [`references/data-insights.md`](references/data-insights.md)
+Full breakdown: [`gtm-linkedin-post-skill/references/data-insights.md`](gtm-linkedin-post-skill/references/data-insights.md)
 
 ## Files
 
 ```
-SKILL.md                      Main instructions and workflow
-references/
-  data-insights.md            The numbers behind every rule
-  hook-library.md             8 hook types with fill-in templates
-  post-formats.md             12 proven post skeletons
-  cta-playbook.md             CTAs, P.S. lines, first comments, DM scripts
-  visuals.md                  Which images work and how to brief them
-  scorecard.md                100-point pre-publish check
+gtm-linkedin-post-skill.zip     Ready to upload to Claude.ai
+gtm-linkedin-post-skill/
+  SKILL.md                      Main instructions and workflow
+  references/
+    data-insights.md            The numbers behind every rule
+    hook-library.md             8 hook types with fill-in templates
+    post-formats.md             12 proven post skeletons
+    cta-playbook.md             CTAs, P.S. lines, first comments, DM scripts
+    visuals.md                  Which images work and how to brief them
+    scorecard.md                100-point pre-publish check
 ```
 
 ## Install
 
-**Claude Code**
+### Option 1: Claude.ai (web, desktop or mobile app)
+
+1. Download **[gtm-linkedin-post-skill.zip](gtm-linkedin-post-skill.zip)** from this repo (click the file, then the download button). Do not unzip it.
+2. In Claude, go to **Settings > Capabilities** and turn on **Code execution and file creation**. Skills need it.
+3. Go to **Customize > Skills**.
+4. Click **+**, then **Create skill**, then **Upload a skill**.
+5. Upload the ZIP file.
+6. Make sure the skill's toggle is on.
+
+That's it. Claude will use the skill on its own whenever you ask for a LinkedIn post. You can also call it by name: "Use the GTM LinkedIn post skill to write a post about..."
+
+On Team or Enterprise plans, an owner may need to turn on Skills in the organization settings first.
+
+**Why use the ZIP and not GitHub's "Download ZIP" button?** Claude needs a folder named exactly `gtm-linkedin-post-skill` with `SKILL.md` inside it. GitHub's download adds `-main` to the folder name, so the upload fails. The ZIP in this repo is already packaged the right way.
+
+### Option 2: Claude Code
+
 ```bash
-git clone https://github.com/hamzamunyr/claude-linkedin-post-skill.git ~/.claude/skills/linkedin-post-psychology
+git clone https://github.com/hamzamunyr/claude-gtm-linkedin-post-skill.git
+mkdir -p ~/.claude/skills
+cp -r claude-gtm-linkedin-post-skill/gtm-linkedin-post-skill ~/.claude/skills/
 ```
 
-**Claude.ai**
-Download this repo as a ZIP and upload it as a skill in Claude.
+Restart Claude Code and run `/skills` to check it's loaded. If you already added the skill on Claude.ai, it also syncs into Claude Code when you sign in with the same account.
+
+### Option 3: Any other AI chat
+
+Open `gtm-linkedin-post-skill/SKILL.md`, paste it into the chat, then paste the reference files it mentions. Then ask for your post.
 
 ## Use it
 

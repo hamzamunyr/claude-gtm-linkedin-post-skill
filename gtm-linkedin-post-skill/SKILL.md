@@ -1,6 +1,6 @@
 ---
-name: linkedin-post-psychology
-description: Writes, rewrites and scores LinkedIn posts that pull high engagement and inbound leads, using patterns learned from 881 top-performing posts by 30 B2B, GTM and AI creators. Use when the user asks for a LinkedIn post, hooks, a lead magnet post, a post idea, a visual for a post, or wants a draft reviewed, scored or improved.
+name: gtm-linkedin-post-skill
+description: Writes and scores high-engagement LinkedIn posts for GTM, B2B and AI creators, using patterns from 881 top posts. Use for LinkedIn posts, hooks, lead magnet posts or post reviews.
 ---
 
 # LinkedIn Post Psychology
